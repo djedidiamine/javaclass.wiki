@@ -2,6 +2,7 @@
 public class   somme {
 
 	public static void main(String[] args) {
+/** j'ai initialisée  les deux  matrice  */ 
 		 int[][]A={{5,2,3}, {3,6,3}};
 		 int[][]B={{6,4,0}, {9,8,1}};
 		 int[][]C;
@@ -12,12 +13,11 @@ public class   somme {
 		     {
 		     for( j=0;j<2;j++)
 		         {
-		    	 {
-		            
+                          {
 		            {
 		     x=A[j][i];
 		     y=B[j][i];
-		    C[i][j] = x*y  ;
+		    C[i][j] = x*y  ;   ///*   la fonction mathématique  si a vous de change    par (* multiplication ou la somme  */
 		 
 		     }		             }
 		         }
