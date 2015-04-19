@@ -17,7 +17,7 @@ public class   somme {
 		            {
 		     x=A[j][i];
 		     y=B[j][i];
-		    C[i][j] = x+y  ;
+		    C[i][j] = x*y  ;
 		 
 		     }		             }
 		         }
